@@ -1,0 +1,26 @@
+# --- Environnement Virtuel ---
+venv/
+ENV/
+env/
+.venv/
+
+db.sqlite3
+db.sqlite3-journal
+
+
+.env
+.secrets
+*.local
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+
+.antigravity/
+*.log
